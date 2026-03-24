@@ -1,0 +1,7 @@
+{
+  "name": "FreshCart Retail Strategy",
+  "description": "A high-converting grocery retail strategy and prototype designed for maximum conversion, AOV, and customer retention.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
